@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mandate Properties — Quiet Architectural Luxury Advisory</title>
+  <meta name="description" content="Mandate Properties is a no-pressure real estate advisory and all-in-one buy, sell, and property legal help firm in the Quiet Architectural Luxury palette." />
+  <meta name="theme-color" content="#1F2120" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%231F2120'/%3E%3Cpath d='M16 46V20h6l10 12 10-12h6v26h-6V31l-10 11-10-11v15z' fill='%238C6D46'/%3E%3C/svg%3E" />
+  <meta property="og:title" content="Mandate Properties — Quiet Architectural Luxury Advisory" />
+  <meta property="og:description" content="Calm, no-pressure advisory for buying, selling, and property legal support with active developer mandates." />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <style>
+    :root {
+      --bg: #EAE6DF;
+      --surface: #F5F2EC;
+      --ink: #1F2120;
+      --muted: #5A5D5B;
+      --accent: #8C6D46;
+      --border: rgba(31, 33, 32, 0.14);
+    }
+    [data-palette="obsidian"] {
+      --bg: #1F2120;
+      --surface: #292C2B;
+      --ink: #EAE6DF;
+      --muted: #B6B1A8;
+      --accent: #B49266;
+      --border: rgba(234, 230, 223, 0.16);
+    }
+    [data-palette="bronze"] {
+      --bg: #2A241E;
+      --surface: #362E26;
+      --ink: #EAE6DF;
+      --muted: #CFC5B7;
+      --accent: #D2B287;
+      --border: rgba(234, 230, 223, 0.16);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Georgia, "Times New Roman", serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+      transition: background 0.25s ease, color 0.25s ease;
+    }
+    .container { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+    header {
+      position: sticky; top: 0; z-index: 20;
+      backdrop-filter: blur(10px);
+      background: color-mix(in srgb, var(--bg) 86%, transparent);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 16px; padding: 14px 0; flex-wrap: wrap;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--ink); }
+    .brand-title { font-size: 15px; letter-spacing: 0.22em; text-transform: uppercase; font-weight: 600; }
+    .brand-sub { font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--accent); }
+    nav a {
+      color: var(--ink); text-decoration: none; font-size: 13px;
+      letter-spacing: 0.12em; text-transform: uppercase; margin-left: 18px;
+    }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 11px 18px; border: 1px solid var(--accent); background: var(--accent);
+      color: #1F2120; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase;
+      cursor: pointer; text-decoration: none; font-family: inherit;
+    }
+    .btn-ghost { background: transparent; color: var(--ink); border-color: var(--border); }
+    .hero { padding: 72px 0 56px; border-bottom: 1px solid var(--border); }
+    .hero-grid { display: grid; grid-template-columns: 1.35fr 0.65fr; gap: 36px; align-items: center; }
+    h1 { font-size: clamp(34px, 5vw, 56px); line-height: 1.12; font-weight: 500; margin-bottom: 18px; }
+    .lead { font-size: 18px; color: var(--muted); max-width: 60ch; margin-bottom: 26px; }
+    .actions { display: flex; gap: 12px; flex-wrap: wrap; }
+    .seal-card {
+      background: var(--surface); border: 1px solid var(--border);
+      padding: 28px; text-align: center;
+    }
+    section { padding: 64px 0; border-bottom: 1px solid var(--border); }
+    .section-head { display: flex; justify-content: space-between; align-items: end; gap: 16px; margin-bottom: 28px; flex-wrap: wrap; }
+    h2 { font-size: clamp(26px, 3.4vw, 38px); font-weight: 500; }
+    .eyebrow { font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--accent); margin-bottom: 6px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+    .card {
+      background: var(--surface); border: 1px solid var(--border);
+      padding: 22px; display: flex; flex-direction: column; gap: 12px;
+    }
+    .card img {
+      width: 100%; height: 210px; object-fit: cover;
+      border: 1px solid var(--border); background: #1F2120;
+    }
+    .card h3 { font-size: 20px; font-weight: 500; }
+    .muted { color: var(--muted); font-size: 14px; }
+    .filters { display: flex; gap: 8px; flex-wrap: wrap; }
+    .chip {
+      padding: 7px 14px; border: 1px solid var(--border); background: transparent;
+      color: var(--ink); font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; cursor: pointer;
+    }
+    .chip.active { background: var(--accent); color: #1F2120; border-color: var(--accent); }
+    .toggles { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 12px; }
+    form { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; background: var(--surface); border: 1px solid var(--border); padding: 26px; }
+    label { display: flex; flex-direction: column; gap: 6px; font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+    input, select, textarea {
+      padding: 11px 12px; border: 1px solid var(--border); background: var(--bg); color: var(--ink); font-family: inherit;
+    }
+    textarea { grid-column: 1 / -1; min-height: 92px; }
+    .full { grid-column: 1 / -1; }
+    footer { padding: 36px 0 56px; color: var(--muted); font-size: 13px; }
+    dialog {
+      margin: auto; max-width: 640px; width: calc(100% - 32px);
+      background: var(--surface); color: var(--ink); border: 1px solid var(--border); padding: 26px;
+    }
+    dialog::backdrop { background: rgba(0, 0, 0, 0.65); }
+    pre {
+      background: #1F2120; color: #EAE6DF; padding: 14px; overflow-x: auto;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; margin: 12px 0;
+    }
+    @media (max-width: 860px) {
+      .hero-grid, .grid-3, form { grid-template-columns: 1fr; }
+      nav { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#top">
+        <svg width="38" height="38" viewBox="0 0 64 64" aria-hidden="true">
+          <circle cx="32" cy="32" r="29" fill="none" stroke="currentColor" stroke-width="3" />
+          <path d="M16 46V21h6l10 11 10-11h6v25h-6V32l-10 10-10-10v14z" fill="#8C6D46" />
+        </svg>
+        <div>
+          <div class="brand-title">Mandate Properties</div>
+          <div class="brand-sub">Quiet Architectural Luxury</div>
+        </div>
+      </a>
+      <nav>
+        <a href="#suite">Suite</a>
+        <a href="#developers">Active Developers</a>
+        <a href="#anti-sales">Anti-Sales Room</a>
+        <a href="#projects">Projects</a>
+        <a href="#inquiry">Inquiry</a>
+      </nav>
+      <div class="actions">
+        <button class="btn btn-ghost" type="button" id="paletteBtn">Palette: Travertine</button>
+        <button class="btn btn-ghost" type="button" id="deployBtn">GitHub Pages</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">No-Pressure Real Estate Advisory</div>
+          <h1>Consult first. Buy only when it feels unmistakably right.</h1>
+          <p class="lead">
+            Mandate Properties is an all-in-one advisory for buying, selling, and property legal help.
+            Tour residences on your free time, say no without friction, and never deal with aggressive follow-up calls.
+          </p>
+          <div class="actions">
+            <a class="btn" href="#projects">Explore Projects</a>
+            <a class="btn btn-ghost" href="#inquiry">Request Silent Dossier</a>
+          </div>
+        </div>
+        <div class="seal-card">
+          <svg width="132" height="132" viewBox="0 0 120 120" aria-label="Mandate Properties Castle M Seal">
+            <circle cx="60" cy="60" r="54" fill="none" stroke="currentColor" stroke-width="4" />
+            <path d="M30 84V44h10l20 20 20-20h10v40H78V62L60 79 42 62v22z" fill="#8C6D46" />
+            <path d="M30 40l8-8 8 8M74 40l8-8 8 8M52 34l8-8 8 8" fill="none" stroke="#8C6D46" stroke-width="3" />
+          </svg>
+          <div class="eyebrow" style="margin-top:12px;">Seal-Ready Monogram</div>
+          <p class="muted">Engineered for embossed dossiers, wax seals, and dark-ground pitch decks.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="suite">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">All-In-One Solutions</div>
+            <h2>Buy, Sell &amp; Property Legal Help</h2>
+          </div>
+          <p class="muted">Independent guidance across transactions, exits, and documentation.</p>
+        </div>
+        <div class="grid-3">
+          <article class="card">
+            <h3>Acquisitions &amp; Buying</h3>
+            <p class="muted">Curated shortlists, micro-market comps, and unhurried walkthroughs tailored to your calendar.</p>
+          </article>
+          <article class="card">
+            <h3>Private Selling &amp; Mandates</h3>
+            <p class="muted">Discreet positioning, buyer qualification, and structured negotiation without public listing noise.</p>
+          </article>
+          <article class="card">
+            <h3>Legal &amp; Title Diligence</h3>
+            <p class="muted">Title verification, RERA checks, EC/patta/sale-deed reviews, and end-to-end registration support.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="developers">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">Partner Roster</div>
+            <h2>Active Developers</h2>
+          </div>
+          <p class="muted">Current mandate tie-ups with verified residential builders.</p>
+        </div>
+        <div class="grid-3">
+          <article class="card">
+            <div class="eyebrow">Active Mandate · 18 Residences</div>
+            <h3>Kaveri Atelier Builders</h3>
+            <p class="muted">Low-density sky villas and stone-clad courtyard apartments.</p>
+          </article>
+          <article class="card">
+            <div class="eyebrow">Active Mandate · 11 Penthouses</div>
+            <h3>Deccan Monolith Estates</h3>
+            <p class="muted">Private-lift residences with acoustic glazing and deep terraces.</p>
+          </article>
+          <article class="card">
+            <div class="eyebrow">Active Mandate · 24 Plots</div>
+            <h3>Coromandel Sanctuary Land</h3>
+            <p class="muted">Gated heritage-edge plots with clear title documentation.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="anti-sales">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">The Anti-Sales Room</div>
+            <h2>Always Open to "No"</h2>
+          </div>
+          <p class="muted">Set your boundaries before we ever share a floor plan.</p>
+        </div>
+        <div class="card">
+          <p id="boundaryStatus"><strong>No-Follow-Up Promise Active:</strong> Zero cold calls, zero countdown timers, and a one-click "Not for me" pass on any listing.</p>
+          <div class="toggles">
+            <button class="chip active" type="button" data-boundary="No-Follow-Up Promise Active: Zero cold calls, zero countdown timers, and a one-click &quot;Not for me&quot; pass on any listing.">No Follow-Up Calls</button>
+            <button class="chip" type="button" data-boundary="Free-Time Viewing Mode: Visit only when your schedule opens—weekdays, weekends, or virtual walkthroughs.">Free-Time Viewings</button>
+            <button class="chip" type="button" data-boundary="Advisory-Only Mode: Get a second opinion on pricing, contracts, or legal papers with zero obligation to transact.">Advisory Only</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">Selected Inventory</div>
+            <h2>Projects</h2>
+          </div>
+          <div class="filters" id="projectFilters">
+            <button class="chip active" data-filter="all" type="button">All</button>
+            <button class="chip" data-filter="residences" type="button">Residences</button>
+            <button class="chip" data-filter="penthouses" type="button">Penthouses</button>
+            <button class="chip" data-filter="land" type="button">Land</button>
+          </div>
+        </div>
+        <div class="grid-3" id="projectsGrid"></div>
+      </div>
+    </section>
+
+    <section id="inquiry">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">Quiet Desk</div>
+            <h2>Request a Dossier</h2>
+          </div>
+          <p class="muted">Choose email-only or legal-first review with zero sales pressure.</p>
+        </div>
+        <form id="inquiryForm">
+          <label>Name <input type="text" name="name" required placeholder="Your name" /></label>
+          <label>Email <input type="email" name="email" required placeholder="you@domain.com" /></label>
+          <label>Track
+            <select name="track">
+              <option>Buying Advisory</option>
+              <option>Selling / Mandate</option>
+              <option>Legal &amp; Title Help</option>
+            </select>
+          </label>
+          <label>Contact Boundary
+            <select name="boundary">
+              <option>Email dossier only (no calls)</option>
+              <option>Scheduled callback only if I ask</option>
+            </select>
+          </label>
+          <label class="full">Notes <textarea name="notes" placeholder="Preferred neighborhood, timeline, or legal question..."></textarea></label>
+          <div class="full actions">
+            <button class="btn" type="submit">Send Quiet Request</button>
+            <span class="muted" id="formStatus" role="status"></span>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p><strong>Mandate Properties</strong> · RERA-ready placeholder notice: Verify project-specific registration numbers, approvals, EC/patta records, and statutory disclosures prior to execution.</p>
+    </div>
+  </footer>
+
+  <dialog id="dossierDialog">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:12px;">
+      <h3 id="dialogTitle">Project Dossier</h3>
+      <button class="chip" type="button" id="closeDialog">Close</button>
+    </div>
+    <p class="muted" id="dialogBody"></p>
+  </dialog>
+
+  <dialog id="deployDialog">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:12px;">
+      <h3>GitHub Pages Deployment</h3>
+      <button class="chip" type="button" id="closeDeploy">Close</button>
+    </div>
+    <p class="muted">Upload <code>index.html</code> to the root of your repository, then enable Pages from <strong>Settings &rarr; Pages &rarr; Deploy from a branch</strong>.</p>
+    <pre>git init
+git add index.html
+git commit -m "Publish Mandate Properties portfolio"
+git branch -M main
+git remote add origin https://github.com/&lt;your-user&gt;/&lt;repo&gt;.git
+git push -u origin main</pre>
+  </dialog>
+
+  <script>
+    const PROJECTS = [
+      {
+        id: "travertine-court",
+        name: "Travertine Court",
+        category: "residences",
+        summary: "Honed stone residences with private foyers and cross-ventilated loggias.",
+        details: "Low-density advisory mandate. Floor plans, legal checklist, and unhurried viewing slots available on request.",
+        image: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80"
+      },
+      {
+        id: "bronze-crown",
+        name: "The Bronze Crown",
+        category: "penthouses",
+        summary: "Full-floor sky penthouses with wraparound decks and acoustic glass.",
+        details: "Direct developer coordination with independent title and RERA verification before any commitment.",
+        image: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80"
+      },
+      {
+        id: "obsidian-acres",
+        name: "Obsidian Acres",
+        category: "land",
+        summary: "Gated estate plots framed by mature trees and quiet internal lanes.",
+        details: "Includes EC/patta review support, boundary verification, and flexible site-visit scheduling.",
+        image: "https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?auto=format&fit=crop&w=900&q=80"
+      }
+    ];
+
+    const fallbackSvg = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='800' height='500'%3E%3Crect width='800' height='500' fill='%231F2120'/%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' fill='%23EAE6DF' font-family='Georgia,serif' font-size='28'%3EMandate Properties%3C/text%3E%3C/svg%3E";
+
+    const grid = document.getElementById("projectsGrid");
+    const dialog = document.getElementById("dossierDialog");
+    const deployDialog = document.getElementById("deployDialog");
+
+    function renderProjects(filter = "all") {
+      const items = filter === "all" ? PROJECTS : PROJECTS.filter(p => p.category === filter);
+      grid.innerHTML = items.map(p => `
+        <article class="card">
+          <img src="${p.image}" alt="${p.name}" loading="lazy" onerror="this.src='${fallbackSvg}'" />
+          <h3>${p.name}</h3>
+          <p class="muted">${p.summary}</p>
+          <div style="margin-top:auto;">
+            <button class="btn btn-ghost" type="button" data-open="${p.id}">View Dossier</button>
+          </div>
+        </article>
+      `).join("");
+    }
+
+    renderProjects();
+
+    document.getElementById("projectFilters").addEventListener("click", (e) => {
+      const btn = e.target.closest("[data-filter]");
+      if (!btn) return;
+      document.querySelectorAll("#projectFilters .chip").forEach(c => c.classList.remove("active"));
+      btn.classList.add("active");
+      renderProjects(btn.dataset.filter);
+    });
+
+    grid.addEventListener("click", (e) => {
+      const btn = e.target.closest("[data-open]");
+      if (!btn) return;
+      const item = PROJECTS.find(p => p.id === btn.dataset.open);
+      if (!item) return;
+      document.getElementById("dialogTitle").textContent = item.name;
+      document.getElementById("dialogBody").textContent = item.details;
+      dialog.showModal();
+    });
+
+    document.getElementById("closeDialog").addEventListener("click", () => dialog.close());
+    document.getElementById("deployBtn").addEventListener("click", () => deployDialog.showModal());
+    document.getElementById("closeDeploy").addEventListener("click", () => deployDialog.close());
+
+    const palettes = [
+      { id: "travertine", label: "Palette: Travertine", attr: "" },
+      { id: "obsidian", label: "Palette: Obsidian", attr: "obsidian" },
+      { id: "bronze", label: "Palette: Bronze", attr: "bronze" }
+    ];
+    let pIdx = 0;
+    document.getElementById("paletteBtn").addEventListener("click", (e) => {
+      pIdx = (pIdx + 1) % palettes.length;
+      const p = palettes[pIdx];
+      if (p.attr) document.documentElement.dataset.palette = p.attr;
+      else delete document.documentElement.dataset.palette;
+      e.target.textContent = p.label;
+    });
+
+    document.querySelectorAll("[data-boundary]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll("[data-boundary]").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        document.getElementById("boundaryStatus").innerHTML = btn.dataset.boundary;
+      });
+    });
+
+    document.getElementById("inquiryForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      document.getElementById("formStatus").textContent = "Recorded locally — no automated follow-up calls will be triggered.";
+      e.target.reset();
+    });
+  </script>
+</body>
+</html>
